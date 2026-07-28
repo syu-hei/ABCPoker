@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">ABCPoker</string>
+    <string name="player_you">NoName</string>
+    <string name="player_bot_1">COM 1</string>
+    <string name="player_bot_2">COM 2</string>
+    <string name="common_you">NoName</string>
+
+    <!-- Lobby -->
+    <string name="lobby_mode_normal">ヘッズアップ</string>
+    <string name="lobby_mode_hundred">6-Max</string>
+    <string name="lobby_mode_tournament">フルリング</string>
+    <string name="lobby_ranking">ランキング</string>
+    <string name="lobby_more">その他</string>
+    <string name="lobby_players">プレイヤー</string>
+    <string name="lobby_in_game">プレイ中</string>
+    <string name="lobby_online">オンライン</string>
+    <string name="lobby_balance_unit">万</string>
+    <string name="lobby_user_prefix">ユーザー</string>
+
+    <!-- Login -->
+    <string name="login_guest">ゲスト</string>
+    <string name="login_register">新規登録</string>
+    <string name="login_signin">ログイン</string>
+    <string name="login_agreement">オフラインでお試し実装中。オンライン機能は現在制限されています。</string>
+
+    <string name="dialog_register_title">新規登録</string>
+    <string name="dialog_login_title">ログイン</string>
+    <string name="label_username">ユーザー名</string>
+    <string name="label_password">パスワード</string>
+    <string name="btn_confirm">確認</string>
+    <string name="btn_cancel">キャンセル</string>
+
+    <!-- Game -->
+    <string name="game_pot">ポット</string>
+    <string name="pot_label">ポット: %d</string>
+    <string name="game_fold">フォールド</string>
+    <string name="game_check">チェック</string>
+    <string name="game_call">コール</string>
+    <string name="game_bet">ベット</string>
+    <string name="game_raise">レイズ</string>
+    <string name="game_street_preflop">プリフロップ</string>
+    <string name="game_street_flop">フロップ</string>
+    <string name="game_street_turn">ターン</string>
+    <string name="game_street_river">リバー</string>
+    <string name="game_street_showdown">ショーダウン</string>
+    <string name="game_table_chat">テーブルチャット</string>
+    <string name="game_say_something">メッセージを入力...</string>
+    <string name="game_props">アイテム</string>
+    <string name="game_throw_prop">アイテムを投げる</string>
+    <string name="game_start_new_hand">新しいハンドを開始</string>
+    <string name="betting_half_pot">1/2 ポット</string>
+    <string name="betting_two_thirds_pot">2/3 ポット</string>
+    <string name="betting_pot">ポット</string>
+    <string name="betting_all_in">オールイン</string>
+    <string name="betting_bet">ベット</string>
+    <string name="betting_raise_to">レイズ先</string>
+    <string name="betting_cancel">キャンセル</string>
+
+    <!-- Ranking -->
+    <string name="ranking_title">ランキング</string>
+    <string name="ranking_wealth">資産</string>
+    <string name="ranking_wins">勝利数</string>
+    <string name="ranking_gold">ゴールド</string>
+    <string name="ranking_levels">レベル</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_language">言語</string>
+    <string name="lang_en">英語</string>
+    <string name="lang_de">ドイツ語</string>
+    <string name="lang_ja">日本語</string>
+</resources>

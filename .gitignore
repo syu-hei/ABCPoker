@@ -1,0 +1,31 @@
+# Build
+.gradle/
+build/
+*/build/
+.kotlin/
+.ksp/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Tooling
+.agent/
+.artifacts/
+
+# Sensitive
+local.properties
+*.jks
+*.keystore
+google-services.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+*.apk
+*.aab
+*.hprof

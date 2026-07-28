@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">ABCPoker</string>
+    <string name="player_you">NoName</string>
+    <string name="player_bot_1">COM 1</string>
+    <string name="player_bot_2">COM 2</string>
+    <string name="common_you">NoName</string>
+
+    <!-- Lobby -->
+    <string name="lobby_mode_normal">Heads-up</string>
+    <string name="lobby_mode_hundred">6-Max</string>
+    <string name="lobby_mode_tournament">Full Ring</string>
+    <string name="lobby_ranking">Rangliste</string>
+    <string name="lobby_more">Mehr</string>
+    <string name="lobby_players">Spieler</string>
+    <string name="lobby_in_game">Im Spiel</string>
+    <string name="lobby_online">Online</string>
+    <string name="lobby_balance_unit">10k</string>
+    <string name="lobby_user_prefix">Benutzer</string>
+
+    <!-- Login -->
+    <string name="login_guest">Gast</string>
+    <string name="login_register">Registrieren</string>
+    <string name="login_signin">Einloggen</string>
+    <string name="login_agreement">Offline-Testversion wird implementiert. Online-Funktionen sind derzeit eingeschränkt.</string>
+
+    <string name="dialog_register_title">Registrieren</string>
+    <string name="dialog_login_title">Einloggen</string>
+    <string name="label_username">Benutzername</string>
+    <string name="label_password">Passwort</string>
+    <string name="btn_confirm">Bestätigen</string>
+    <string name="btn_cancel">Abbrechen</string>
+
+    <!-- Game -->
+    <string name="game_pot">Pot</string>
+    <string name="pot_label">POT: %d</string>
+    <string name="game_fold">Aussteigen</string>
+    <string name="game_check">Checken</string>
+    <string name="game_call">Mitgehen</string>
+    <string name="game_bet">Setzen</string>
+    <string name="game_raise">Erhöhen</string>
+    <string name="game_street_preflop">Pre-flop</string>
+    <string name="game_street_flop">Flop</string>
+    <string name="game_street_turn">Turn</string>
+    <string name="game_street_river">River</string>
+    <string name="game_street_showdown">Showdown</string>
+    <string name="game_table_chat">Tisch-Chat</string>
+    <string name="game_say_something">Sag etwas...</string>
+    <string name="game_props">Requisiten</string>
+    <string name="game_throw_prop">Requisite werfen</string>
+    <string name="game_start_new_hand">Neue Hand starten</string>
+    <string name="betting_half_pot">1/2 Pot</string>
+    <string name="betting_two_thirds_pot">2/3 Pot</string>
+    <string name="betting_pot">Pot</string>
+    <string name="betting_all_in">All-in</string>
+    <string name="betting_bet">Setzen</string>
+    <string name="betting_raise_to">Erhöhen auf</string>
+    <string name="betting_cancel">Abbrechen</string>
+
+    <!-- Ranking -->
+    <string name="ranking_title">Rangliste</string>
+    <string name="ranking_wealth">Vermögen</string>
+    <string name="ranking_wins">Gewinne</string>
+    <string name="ranking_gold">Gold</string>
+    <string name="ranking_levels">Level</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_language">Sprache</string>
+    <string name="lang_en">Englisch</string>
+    <string name="lang_de">Deutsch</string>
+    <string name="lang_ja">Japanisch</string>
+</resources>

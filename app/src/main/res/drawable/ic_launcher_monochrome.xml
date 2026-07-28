@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Simplified Ace/Chip Symbol -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Outer Ring -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M54,21 A33,33 0 1,1 53.99,21 Z M54,25 A29,29 0 1,0 54.01,25 Z" />
+
+        <!-- Spade Symbol -->
+        <group
+            android:translateX="54"
+            android:translateY="54">
+            <path
+                android:fillColor="#000000"
+                android:pathData="M0,-15 C-8,-15 -14,-5 -14,4 C-14,10 -10,14 -5,14 C-2,14 0,11 0,11 C0,11 2,14 5,14 C10,14 14,10 14,4 C14,-5 8,-15 0,-15 Z" />
+            <path
+                android:fillColor="#000000"
+                android:pathData="M-2,12 L2,12 L4,18 L-4,18 Z" />
+        </group>
+    </group>
+
+</vector>
