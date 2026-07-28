@@ -1,18 +1,22 @@
-# ABCPoker - Native Android Poker Client
+# ABCPoker
+A poker app built with Jetpack Compose.
 
-A high-fidelity, native Android Texas Hold'em poker app built with Jetpack Compose.
+What is this?
+- **Poker Game**: It's Texas Hold'em. You play, you bet, you win (hopefully). 
+- **Smart COMs**: The computer players (COMs) aren't just random. They use the Chen Formula to decide when to push or fold.
+- **Flexible Tables**: Pick 2, 6, or 9 players. The layout scales to fit your screen.
+- **Multilingual**: Switch between English, Japanese, and German on the fly.
+- **Social Fun**: Throw a heart or a tomato at your opponents just because you can.
 
-## Key Features
-- **Dynamic Game Modes**: Support for Heads-up (2 players), 6-Max, and Full Ring (9 players) with optimized layouts.
-- **Advanced AI**: COM players powered by the Chen Formula and Pot Odds logic.
-- **Robust Engine**: Full implementation of Texas Hold'em rules, including Side Pots and automatic hand transitions.
-- **Multi-Language**: Built-in support for English, Japanese, and German.
-- **Social Interaction**: Real-time chat and interactive throwing props (tomatoes, hearts, etc.).
-- **Modern UI**: Dark "Underground" aesthetic with Material 3 and Navigation 3.
+Tech Stuff
+- **UI**: Jetpack Compose, Material 3
+- **Navigation**: Navigation 3 (State-driven)
+- **Architecture**: MVVM (ViewModel + StateFlow)
+- **Engine**: Custom poker logic with Side Pot support.
 
-## Tech Stack
-- **Language**: Kotlin
-- **UI Framework**: Jetpack Compose
-- **Navigation**: Navigation 3
-- **Architecture**: MVVM
-- **Asynchrony**: Flow, Coroutines
+How to Play
+The easiest way is to just grab the latest `app-debug.apk` from the Releases page and install it on your Android phone.
+
+If you're a dev:
+1. Open the project in Android Studio.
+2. Build and run!
